@@ -1,5 +1,5 @@
 ---
-name: canvas
+name: Canvas
 description: Access Canvas LMS courses and course files when the user asks to inspect, list, or download materials from their Canvas account. Use for Canvas LMS, not the Canva design service.
 ---
 
